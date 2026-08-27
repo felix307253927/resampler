@@ -1,5 +1,9 @@
+
+
 # resampler
 js audio resampler
+
+Include `Resampler.js` and `util.js` before this example.
 
 ### example
 ```javascript
